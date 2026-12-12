@@ -1,27 +1,4 @@
 {
-  "version": "2.37",
-  "apk": "https://tadabbur-update.balgold224.workers.dev/tadabbur.apk",
-  "notes": {
-    "fa": [
-      "ترجمه‌ی گویا با صدای استاد قادرپناه برای چهار سوره",
-      "صفحه‌ی اصلی با آیکون‌های جدید (روشن و تیره)",
-      "صدای اعلان اذان کوتاه‌تر شد",
-      "بروزرسانی بهتر شد",
-      "Expressive audio translation by Master Ghaderpanah for four Surahs"
-    ],
-    "en": [
-      "ترجمه‌ی گویا با صدای استاد قادرپناه برای چهار سوره",
-      "صفحه‌ی اصلی با آیکون‌های جدید (روشن و تیره)",
-      "صدای اعلان اذان کوتاه‌تر شد",
-      "بروزرسانی بهتر شد",
-      "Expressive audio translation by Master Ghaderpanah for four Surahs"
-    ],
-    "ar": [
-      "ترجمه‌ی گویا با صدای استاد قادرپناه برای چهار سوره",
-      "صفحه‌ی اصلی با آیکون‌های جدید (روشن و تیره)",
-      "صدای اعلان اذان کوتاه‌تر شد",
-      "بروزرسانی بهتر شد",
-      "Expressive audio translation by Master Ghaderpanah for four Surahs"
-    ]
-  }
+  "version": "2.43",
+  "apk": "https://tadabbur-update.balgold224.workers.dev/tadabbur.apk"
 }
